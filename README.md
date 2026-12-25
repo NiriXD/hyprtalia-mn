@@ -19,10 +19,10 @@
 ## Preview
 
 <div align="center">
-  <img src="https://placehold.co/1366x768/000000/FFFFFF?text=Clean+Desktop" alt="Clean Desktop" width="100%" />
+  <img width="1366" height="768" alt="desktop" src="https://github.com/user-attachments/assets/516a07fc-e1cc-4184-8a06-c5602edc4822" />
   <br /><br />
-  <img src="https://placehold.co/670x380/000000/FFFFFF?text=Foot+%26+Fastfetch" alt="Foot and Fastfetch" width="49%" />
-  <img src="https://placehold.co/670x380/000000/FFFFFF?text=Rofi+%26+Hyprlock" alt="Rofi and Hyprlock" width="49%" />
+  <img width="1366" height="768" alt="footandfastfetch" src="https://github.com/user-attachments/assets/99106b05-c1f0-4309-a267-ab61dd2410ae" />
+  <img width="726" height="602" alt="rofi" src="https://github.com/user-attachments/assets/bc4f643f-9b54-44b2-a25a-0bf1a2adfaa6" />
 </div>
 
 ## Components
@@ -43,28 +43,28 @@
 ## Installation
 
 1. **Clone the repository:**
-   \`\`\`bash
+   ```bash
    git clone https://github.com/NiriXD/hyprtalia-mn.git ~/hyprtalia
    cd ~/hyprtalia
-   \`\`\`
+   ```
 
 2. **Run the installer script:**
-   \`\`\`bash
+   ```bash
    chmod +x install.sh
    ./install.sh
-   \`\`\`
+   ```
 
 ## Keybinds
 
 | Keybind | Action |
 | :--- | :--- |
-| \`Super + Return\` | Open Foot Terminal |
-| \`Super + D\` | Open Rofi Launcher |
-| \`Super + Q\` | Close Focused Window |
-| \`Super + L\` | Lock Screen (Hyprlock) |
-| \`Super + N\` | Toggle / Disable Night Light (Hyprsunset) |
-| \`Print\` | Region Screenshot (Slurp + Grim) |
-| \`Super + Left Click\` | Move Window |
-| \`Super + Right Click\` | Resize Window |
-| \`Super + Arrow Keys\` | Move Focus |
-| \`Super + 1-9\` | Switch Workspace |
+| `Super + Return` | Open Foot Terminal |
+| `Super + D` | Open Rofi Launcher |
+| `Super + Q` | Close Focused Window |
+| `Super + L` | Lock Screen (Hyprlock) |
+| `Super + N` | Toggle / Disable Night Light (Hyprsunset) |
+| `Print` | Region Screenshot (Slurp + Grim) |
+| `Super + Left Click` | Move Window |
+| `Super + Right Click` | Resize Window |
+| `Super + Arrow Keys` | Move Focus |
+| `Super + 1-9` | Switch Workspace |
