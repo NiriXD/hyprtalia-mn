@@ -3,9 +3,9 @@
   <h1>hyprtalia</h1>
   <p>Minimalist black Hyprland rice featuring Waybar, Rofi, Foot, Fish, and Maple Mono.</p>
   <p>
-    <a href="https://github.com/stargazers"><img src="https://shields.io/github/stars/NiriXD/hyprtalia?style=flat&labelColor=000000&color=222222" alt="Stars" /></a>
-    <a href="https://github.com/commits"><img src="https://shields.io/github/last-commit/NiriXD/hyprtalia?style=flat&labelColor=000000&color=222222" alt="Last Commit" /></a>
-    <a href="https://github.com/blob/main/LICENSE"><img src="https://shields.io/github/license/NiriXD/hyprtalia?style=flat&labelColor=000000&color=222222" alt="License" /></a>
+    <a href="https://github.com/stargazers"><img src="https://shields.io/github/stars/NiriXD/hyprtalia-mn?style=flat&labelColor=000000&color=222222" alt="Stars" /></a>
+    <a href="https://github.com/commits"><img src="https://shields.io/github/last-commit/NiriXD/hyprtalia-mn?style=flat&labelColor=000000&color=222222" alt="Last Commit" /></a>
+    <a href="https://github.com/blob/main/LICENSE"><img src="https://shields.io/github/license/NiriXD/hyprtalia-mn?style=flat&labelColor=000000&color=222222" alt="License" /></a>
     <img src="https://shields.io/badge/WM-Hyprland-000000?style=flat&labelColor=000000&color=222222&logo=hyprland&logoColor=white" alt="WM" />
     <img src="https://shields.io/badge/Bar-Waybar-000000?style=flat&labelColor=000000&color=222222" alt="Bar" />
     <img src="https://shields.io/badge/Launcher-Rofi-000000?style=flat&labelColor=000000&color=222222" alt="Launcher" />
