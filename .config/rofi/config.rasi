@@ -1,0 +1,79 @@
+configuration {
+    modi: "drun";
+    show-icons: true;
+    icon-theme: "Papirus-Dark";
+    display-drun: "";
+    drun-display-format: "{name}";
+    font: "Maple Mono NF 11";
+}
+
+@theme "/dev/null"
+
+* {
+    bg:          rgba(13, 13, 13, 0.85);
+    bg-alt:      rgba(32, 32, 32, 0.85);
+    fg:          #ebebeb;
+    fg-dim:      #777777;
+    border-col:  rgba(255, 255, 255, 0.14);
+
+    background-color: transparent;
+    text-color:       @fg;
+    margin:           0;
+    padding:          0;
+    spacing:          0;
+}
+
+window {
+    width:            420px;
+    background-color: @bg;
+    border:           1px solid;
+    border-color:     @border-col;
+    border-radius:    12px;
+    padding:          14px;
+}
+
+mainbox {
+    children: [ inputbar, listview ];
+    spacing:  10px;
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border-radius:    8px;
+    padding:          10px 14px;
+    children:         [ entry ];
+}
+
+entry {
+    placeholder:       "Search...";
+    placeholder-color: @fg-dim;
+}
+
+listview {
+    lines:        6;
+    columns:      1;
+    fixed-height: false;
+    scrollbar:    false;
+}
+
+element {
+    padding:       8px 12px;
+    border-radius: 6px;
+    spacing:       12px;
+    children:      [ element-icon, element-text ];
+}
+
+element-icon {
+    size:             24px;
+    vertical-align:   0.5;
+}
+
+element selected {
+    background-color: rgba(235, 235, 235, 0.14);
+    text-color:       #ffffff;
+}
+
+element-text {
+    text-color:     inherit;
+    vertical-align: 0.5;
+}
